@@ -91,3 +91,9 @@ npm test
 ## License
 
 MIT © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/writing-a-compliant-rfc-6902-json-patch-cli-in-one-evening-zero-runtime-deps-2amf
+<!-- /sen-publish:links -->
