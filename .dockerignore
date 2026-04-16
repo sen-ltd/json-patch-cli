@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+.dockerignore
+README.md
+assets
+tests
+.DS_Store
+*.log
